@@ -1,0 +1,789 @@
+{
+ "features": [
+  {
+   "key": "Booking",
+   "feature_id": 1,
+   "name": "Order Creation",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "Booking Forward",
+     "Booking Reverse"
+    ]
+   }
+  },
+  {
+   "key": "B2B_Logistics",
+   "feature_id": 1,
+   "name": "B2B Logistics",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Cancellation",
+   "feature_id": 38,
+   "name": "Cancellation API",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "COD_Ops",
+   "feature_id": null,
+   "name": "COD Operations",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Serviceability",
+   "feature_id": 6,
+   "name": "Serviceability",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "versions": [
+     "SERVICEABILITY_API_V1",
+     "SERVICEABILITY_API_V2",
+     "SERVICEABILITY_API_V3",
+     "SERVICEABILITY_API_V4"
+    ]
+   }
+  },
+  {
+   "key": "PUDO",
+   "feature_id": null,
+   "name": "PUDO Network",
+   "group": "pre_dispatch",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Recommendation",
+   "feature_id": 2,
+   "name": "Recommendation Basic (rule-based)",
+   "group": "carrier_allocation",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Recommendation_SmartAlloc",
+   "feature_id": 3,
+   "name": "Recommendation Advanced \u2014 SmartAlloc (ML)",
+   "group": "carrier_allocation",
+   "billing_signal": false,
+   "star": "SmartAlloc",
+   "diagnostics": {}
+  },
+  {
+   "key": "EDD",
+   "feature_id": 4,
+   "name": "EDD Basic",
+   "group": "edd",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "EDD_DS",
+   "feature_id": 5,
+   "name": "EDD Advanced \u2014 DS model",
+   "group": "edd",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "EDD_INTL",
+   "feature_id": null,
+   "name": "EDD International",
+   "group": "edd",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Tracking",
+   "feature_id": 7,
+   "name": "Tracking",
+   "group": "tracking",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "Tracking Forward",
+     "Tracking Reverse"
+    ]
+   }
+  },
+  {
+   "key": "CONTROL_TOWER",
+   "feature_id": 32,
+   "name": "Control Tower VANTAGE",
+   "group": "tracking",
+   "billing_signal": false,
+   "star": "Vantage",
+   "diagnostics": {
+    "modules": [
+     "CONTROL_TOWER_FORWARD",
+     "CONTROL_TOWER_REVERSE",
+     "CONTROL_TOWER_RTO",
+     "CONTROL_TOWER_QCOM"
+    ]
+   }
+  },
+  {
+   "key": "HLD",
+   "feature_id": 33,
+   "name": "HLD \u2014 Hyperlocal/Quick-commerce",
+   "group": "tracking",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Dashboard_Reports",
+   "feature_id": null,
+   "name": "Dashboard Reports",
+   "group": "reporting",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Invoice_Recon",
+   "feature_id": null,
+   "name": "Invoice Reconciliation",
+   "group": "reporting",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_MANAGEMENT",
+   "feature_id": 20,
+   "name": "NDR Management",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "NDR_MANAGEMENT_SHIPMENT_WISE"
+    ]
+   }
+  },
+  {
+   "key": "NDR_JOURNEY",
+   "feature_id": 21,
+   "name": "NDR_JOURNEY",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "NDR_JOURNEY_SHIPMENT_WISE"
+    ]
+   }
+  },
+  {
+   "key": "NDR_BOT",
+   "feature_id": 21,
+   "name": "NDR_BOT",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "NDR_BOT_SHIPMENT_WISE"
+    ]
+   }
+  },
+  {
+   "key": "NDR_Feedback",
+   "feature_id": null,
+   "name": "NDR Feedback Signals",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_AI_AGENT",
+   "feature_id": 23,
+   "name": "Nova \u2014 NDR AI Voice Agent",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": "Nova",
+   "diagnostics": {
+    "breakdown": [
+     "NDR_AI_AGENT_WITHOUT_VOICEMAIL"
+    ]
+   }
+  },
+  {
+   "key": "ORDER_CONFIRMATION",
+   "feature_id": null,
+   "name": "AI Order Confirmation",
+   "group": "ndr",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "ORDER_CONFIRMATION_WITHOUT_VOICEMAIL"
+    ]
+   }
+  },
+  {
+   "key": "NPR_AI_AGENT",
+   "feature_id": 30,
+   "name": "NPR AI Agent (reverse Nova)",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Returns_UI",
+   "feature_id": 24,
+   "name": "Managed Returns Platform (Returns UI)",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Exchanges_UI",
+   "feature_id": 25,
+   "name": "Exchanges UI",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Returns_API",
+   "feature_id": 26,
+   "name": "Returns over API",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Refund_Automation",
+   "feature_id": 28,
+   "name": "Refund Automation",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Reverse_Pickup",
+   "feature_id": null,
+   "name": "Reverse Pickup / NPR",
+   "group": "returns",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SMS",
+   "feature_id": 9,
+   "name": "SMS Notifications",
+   "group": "comms",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "SMS Credits",
+     "Sms Via Shipsense Gateway"
+    ],
+    "on_cp_gateway": false
+   }
+  },
+  {
+   "key": "Whatsapp",
+   "feature_id": 12,
+   "name": "WhatsApp Notifications",
+   "group": "comms",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "WHATSAPP_VIA_SHIPSENSE_GATEWAY"
+    ],
+    "on_cp_gateway": false
+   }
+  },
+  {
+   "key": "Email",
+   "feature_id": 10,
+   "name": "Email Notifications",
+   "group": "comms",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "Emails Via Shipsense Gateway"
+    ],
+    "on_cp_gateway": false
+   }
+  },
+  {
+   "key": "IVRS",
+   "feature_id": 11,
+   "name": "IVRS Notifications",
+   "group": "comms",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "breakdown": [
+     "Ivrs Via Shipsense Gateway"
+    ],
+    "on_cp_gateway": false
+   }
+  },
+  {
+   "key": "Marketing_Tool",
+   "feature_id": 19,
+   "name": "Marketing Tool",
+   "group": "comms",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Edit_Order",
+   "feature_id": 35,
+   "name": "Edit Order App",
+   "group": "self_serve",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "POD",
+   "feature_id": 37,
+   "name": "Proof of Delivery",
+   "group": "self_serve",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "POD_AI",
+   "feature_id": null,
+   "name": "POD AI Verification",
+   "group": "self_serve",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NPS",
+   "feature_id": 39,
+   "name": "NPS",
+   "group": "self_serve",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {
+    "versions": [
+     "NPS_V1",
+     "NPS_V2"
+    ]
+   }
+  },
+  {
+   "key": "Reporting_API",
+   "feature_id": 40,
+   "name": "Reporting API",
+   "group": "reporting",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CarrierPortal",
+   "feature_id": null,
+   "name": "CarrierPortal (carrier/seller ops)",
+   "group": "self_serve",
+   "billing_signal": false,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Booking_Forward",
+   "feature_id": null,
+   "name": "Booking Forward",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Booking_Reverse",
+   "feature_id": null,
+   "name": "Booking Reverse",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Tracking_Forward",
+   "feature_id": null,
+   "name": "Tracking Forward",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Tracking_Reverse",
+   "feature_id": null,
+   "name": "Tracking Reverse",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CONTROL_TOWER_FORWARD",
+   "feature_id": null,
+   "name": "CONTROL_TOWER_FORWARD",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CONTROL_TOWER_QCOM",
+   "feature_id": null,
+   "name": "CONTROL_TOWER_QCOM",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CONTROL_TOWER_REVERSE",
+   "feature_id": null,
+   "name": "CONTROL_TOWER_REVERSE",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CONTROL_TOWER_RTO",
+   "feature_id": null,
+   "name": "CONTROL_TOWER_RTO",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SERVICEABILITY_API_V1",
+   "feature_id": null,
+   "name": "SERVICEABILITY_API_V1",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SERVICEABILITY_API_V2",
+   "feature_id": null,
+   "name": "SERVICEABILITY_API_V2",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SERVICEABILITY_API_V3",
+   "feature_id": null,
+   "name": "SERVICEABILITY_API_V3",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SERVICEABILITY_API_V4",
+   "feature_id": null,
+   "name": "SERVICEABILITY_API_V4",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NPS_V1",
+   "feature_id": null,
+   "name": "NPS_V1",
+   "group": "self_serve",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NPS_V2",
+   "feature_id": null,
+   "name": "NPS_V2",
+   "group": "self_serve",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "HLD_Booking",
+   "feature_id": null,
+   "name": "HLD Booking",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "HLD_Tracking",
+   "feature_id": null,
+   "name": "HLD Tracking",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "HLD_Reallocation_Cancellation",
+   "feature_id": null,
+   "name": "HLD Reallocation Cancellation",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "HLD_Reallocation_Manifestation",
+   "feature_id": null,
+   "name": "HLD Reallocation Manifestation",
+   "group": "tracking",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "B2B_Location_Master_Store",
+   "feature_id": null,
+   "name": "B2B Location Master Store",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "B2B_Pickup_Request",
+   "feature_id": null,
+   "name": "B2B Pickup Request",
+   "group": "pre_dispatch",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Dashboard_Reports_Downloaded",
+   "feature_id": null,
+   "name": "Dashboard Reports Downloaded",
+   "group": "reporting",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Report_Sent",
+   "feature_id": null,
+   "name": "Report Sent",
+   "group": "reporting",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_Ops_Feedback",
+   "feature_id": null,
+   "name": "NDR Ops Feedback",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_User_Feedback",
+   "feature_id": null,
+   "name": "NDR User Feedback",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Pickup_Request",
+   "feature_id": null,
+   "name": "Pickup Request",
+   "group": "returns",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CarrierPortal_Carrier_Account",
+   "feature_id": null,
+   "name": "CarrierPortal Carrier Account",
+   "group": "self_serve",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CarrierPortal_Sub_User",
+   "feature_id": null,
+   "name": "CarrierPortal Sub User",
+   "group": "self_serve",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "CARRIERPORTAL_APP",
+   "feature_id": null,
+   "name": "CARRIERPORTAL_APP",
+   "group": "self_serve",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_AI_AGENT_WITHOUT_VOICEMAIL",
+   "feature_id": null,
+   "name": "NDR_AI_AGENT_WITHOUT_VOICEMAIL",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "ORDER_CONFIRMATION_WITHOUT_VOICEMAIL",
+   "feature_id": null,
+   "name": "ORDER_CONFIRMATION_WITHOUT_VOICEMAIL",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_MANAGEMENT_SHIPMENT_WISE",
+   "feature_id": null,
+   "name": "NDR_MANAGEMENT_SHIPMENT_WISE",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Emails_Via_Shipsense_Gateway",
+   "feature_id": null,
+   "name": "Emails Via Shipsense Gateway",
+   "group": "comms",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "SMS_Credits",
+   "feature_id": null,
+   "name": "SMS Credits",
+   "group": "comms",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Sms_Via_Shipsense_Gateway",
+   "feature_id": null,
+   "name": "Sms Via Shipsense Gateway",
+   "group": "comms",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Ivrs_Via_Shipsense_Gateway",
+   "feature_id": null,
+   "name": "Ivrs Via Shipsense Gateway",
+   "group": "comms",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "WHATSAPP_VIA_SHIPSENSE_GATEWAY",
+   "feature_id": null,
+   "name": "WHATSAPP_VIA_SHIPSENSE_GATEWAY",
+   "group": "comms",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_JOURNEY_SHIPMENT_WISE",
+   "feature_id": null,
+   "name": "NDR_JOURNEY_SHIPMENT_WISE",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "NDR_BOT_SHIPMENT_WISE",
+   "feature_id": null,
+   "name": "NDR_BOT_SHIPMENT_WISE",
+   "group": "ndr",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Reports_Pro_Instant",
+   "feature_id": null,
+   "name": "Reports Pro Instant",
+   "group": "reporting",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  },
+  {
+   "key": "Reports_Pro_Scheduled",
+   "feature_id": null,
+   "name": "Reports Pro Scheduled",
+   "group": "reporting",
+   "billing_signal": true,
+   "star": null,
+   "diagnostics": {}
+  }
+ ],
+ "suite": {
+  "key": "NDR_suite",
+  "name": "NDR Suite (Management + Journey + Bot)"
+ }
+}

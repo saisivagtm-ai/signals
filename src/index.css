@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+  body {
+    @apply bg-canvas text-ink antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-panel rounded-xl border border-slate-200 shadow-sm;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+  .btn {
+    @apply inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-ink-soft hover:bg-slate-50 disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply border-ink bg-ink text-white hover:bg-slate-800;
+  }
+  .btn-secondary {
+    @apply border-slate-300 bg-slate-100 text-ink-soft hover:bg-slate-200;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent text-ink-soft hover:bg-slate-100;
+  }
+  .btn-sm {
+    @apply px-2.5 py-1 text-xs;
+  }
+  .input {
+    @apply rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm focus:border-ink focus:outline-none;
+  }
+  .th {
+    @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-ink-mute;
+  }
+  .td {
+    @apply px-3 py-2 text-sm;
+  }
+  /* Semantic inline notes (status messages) — was amber-for-everything before. */
+  .note-ok {
+    @apply text-emerald-700;
+  }
+  .note-warn {
+    @apply text-amber-700;
+  }
+  .note-bad {
+    @apply text-rose-600;
+  }
+  /* Subtle info panel (CRM/next-action boxes). */
+  .panel-soft {
+    @apply rounded-lg border border-slate-200 bg-slate-50 p-3;
+  }
+}
+
+/* Markdown rendering for the assistant answers */
+.md h2 { @apply mt-3 mb-1 text-base font-semibold text-ink; }
+.md h3 { @apply mt-2 mb-1 text-sm font-semibold text-ink; }
+.md p { @apply my-1.5; }
+.md ul { @apply my-1.5 list-disc pl-5; }
+.md ol { @apply my-1.5 list-decimal pl-5; }
+.md li { @apply my-0.5; }
+.md strong { @apply font-semibold text-ink; }
+.md a { @apply text-indigo-600 underline; }
+.md code { @apply rounded bg-slate-100 px-1 text-[0.85em]; }
+.md table { @apply my-2 w-full border-collapse text-xs; }
+.md th { @apply border border-slate-200 bg-slate-50 px-2 py-1 text-left font-semibold; }
+.md td { @apply border border-slate-200 px-2 py-1 align-top; }
